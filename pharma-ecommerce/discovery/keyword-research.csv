@@ -70,3 +70,13 @@ teneligliptin 20 mg metformin 500,Informational,390,15,0.01,High,Teneligliptin 2
 dapagliflozin 10 mg sitagliptin 100 metformin 500,Transactional,480,14,0.02,High,Dapagliflozin + Sitagliptin + Metformin,/product/ (exact strength to verify in catalogue),Product page,P2,"Ubersuggest (Google India, en)",2026-12-25
 amlodipine 5 mg vs telmisartan 40 mg which is better,Comparison (clinical),390,23,0.0,None - do not target,-,none,"Excluded: clinical comparison needs prescriber, not a shop page",Excluded,"Ubersuggest (Google India, en)",2026-12-25
 azithromycin 500 dose for adults,Informational (dosing),2900,37,0.0,None - do not target,-,none,Excluded: dosing advice,Excluded,"Ubersuggest (Google India, en)",2026-12-25
+wholesale medicine,Commercial,2400,19,0.64,High (B2B),B2B,/wholesale/,B2B landing,P1 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+medicine wholesalers,Commercial,2400,18,0.7,High (B2B),B2B,/wholesale/,B2B landing (same URL),P1 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+wholesale medicine online,Transactional,480,16,0.62,High (B2B),B2B,/wholesale/,B2B landing (same URL),P1 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+wholesale pharmacy,Commercial,480,18,1.18,High (B2B),B2B,/wholesale/,B2B landing (same URL),P2 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+pharma wholesaler,Commercial,390,18,1.16,High (B2B),B2B,/wholesale/,B2B landing (same URL),P2 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+medicine wholesale price list,Commercial,320,21,0.58,High (B2B),B2B,/wholesale/price-list/,Price list page,P1 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+wholesale medicine market in lucknow,Local,170,19,0.01,Medium (B2B),B2B,/wholesale/{state}/{city}/ only where we deliver,City page,P3 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine franchise,Commercial,320,13,0.67,Medium,Retailer acquisition,/wholesale/become-a-partner/,Partner page,P2 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+medical store franchise,Commercial,880,15,0.72,Medium,Retailer acquisition,/wholesale/become-a-partner/,Partner page (same URL),P3 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+how to open medical store,Informational,480,11,0.69,Medium,Retailer education,/guides/how-to-open-a-medical-store/,Guide (legal review),P2 if B2B,"Ubersuggest (Google India, en)",2026-12-25
