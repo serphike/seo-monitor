@@ -8,6 +8,18 @@ Companion files in this folder:
 - `product-catalogue-dataset.csv`: every product URL in the reference sitemap, with the fields the site publishes.
 - `keyword-research.csv`: 71 keywords with volume, difficulty, CPC, intent and a provisional target URL.
 
+## Update, 25 December 2026: client is a UGO Generic distributor
+
+The client has stated that the business is an Indian distributor of UGO Generic and proposes the brand name "ugogenericmedicine". This has not been verified with documents. Consequences:
+
+- **Decision 2 is answered.** The catalogue is the UGO Generic range supplied by KMHP Ventures / Zota Healthcare.
+- **The name needs written consent from the brand owner.** Being a distributor does not by itself give the right to use "UGO Generic" in a business name or domain. Build does not start under this name until the distribution agreement or a letter from the brand owner permits it.
+- **The site must say what it is.** Header, footer, about page and Organization schema identify the business as an authorised distributor under its own legal name, with its own licence numbers and address. It must not present itself as the manufacturer or as the official UGO Generic site.
+- **Product content comes from the brand owner.** Product master data, pack images and descriptions should be supplied or approved by them, not taken from ugogeneric.com.
+- **Channel conflict.** The brand owner already runs a B2B ordering platform and an app. Our territory, customer type and pricing rules need to be agreed with them so the two do not compete.
+
+Decisions 1, 3, 4 and 5 remain open.
+
 ## Decisions needed before architecture can be finalised
 
 The reference site turned out to be a different kind of business from the one the brief describes. These five answers change the architecture, the checkout and the legal model.
