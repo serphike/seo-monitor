@@ -1,0 +1,72 @@
+keyword,search_intent,monthly_search_volume_india,seo_difficulty_0_100,cpc_usd,commercial_potential,relevant_product_or_category,recommended_target_url_provisional,content_type,priority,data_source,research_date
+generic medicine,Informational/Commercial,40500,37,0.345,Medium,Brand / all,/,Homepage + /health-information/what-is-generic-medicine/ (split by intent),P1,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine online,Commercial,6600,50,0.54,High,All,/,Homepage,P1,"Ubersuggest (Google India, en)",2026-12-25
+buy generic medicines online,Transactional,590,46,0.42,High,All,/,Homepage,P1,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine order online,Transactional,480,28,0.39,High,All,/shop/,Shop landing,P1,"Ubersuggest (Google India, en)",2026-12-25
+online generic medicine store,Commercial,140,26,0.26,High,All,/,Homepage,P2,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine store,Navigational/Local,880,40,0.23,Low (local intent),-,none (local-pack intent),Do not target,P4,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine store near me,Local,14800,13,0.18,Low online (store-locator intent),-,/stores/ only if physical outlets exist,Store locator,P4,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine near me,Local,8100,15,0.27,Low online,-,/stores/ only if physical outlets exist,Store locator,P4,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine shop near me,Local,6600,16,0.22,Low online,-,/stores/ only if physical outlets exist,Store locator,P4,"Ubersuggest (Google India, en)",2026-12-25
+online medicine store,Commercial,880,66,0.4,High,All,/,Homepage (secondary),P3,"Ubersuggest (Google India, en)",2026-12-25
+buy medicine online,Transactional,6600,67,0.53,High,All,/,Homepage (secondary; dominated by large e-pharmacies),P3,"Ubersuggest (Google India, en)",2026-12-25
+online pharmacy,Commercial,12100,35,0.27,High,All,/,Homepage (secondary),P3,"Ubersuggest (Google India, en)",2026-12-25
+online pharmacy in india,Commercial,1300,85,0.36,High,All,/,Homepage (secondary),P4,"Ubersuggest (Google India, en)",2026-12-25
+best online pharmacy in india,Commercial,480,66,0.72,Medium,All,/about/,About / trust page,P4,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine app,Commercial,1300,40,0.64,Medium,-,none unless an app exists,-,P4,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine company,Commercial,880,16,0.72,Medium,Brand,/about/,About,P2,"Ubersuggest (Google India, en)",2026-12-25
+branded generic medicine,Informational,1600,57,0.32,Low,-,/health-information/branded-generic-vs-generic/,Article,P3,"Ubersuggest (Google India, en)",2026-12-25
+pharma wholesale,Commercial,590,19,0.81,High (B2B),B2B,/wholesale/,B2B landing,P1 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+pharma wholesale near me,Commercial/Local,480,20,0.39,Medium (B2B),B2B,/wholesale/,B2B landing,P2 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+pharma wholesale distribution,Commercial,320,17,0.645,Medium (B2B),B2B,/wholesale/,B2B landing,P2 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine wholesale,Commercial,140,20,0.355,High (B2B),B2B,/wholesale/,B2B landing,P1 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine wholesale price list,Commercial,110,12,0.315,High (B2B),B2B,/wholesale/price-list/,Gated price list page,P1 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine wholesale near me,Local,90,9,0.31,Medium (B2B),B2B,/wholesale/,B2B landing,P3 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine wholesale online,Transactional,50,24,0.225,High (B2B),B2B,/wholesale/,B2B landing,P2 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine wholesale suppliers,Commercial,50,8,0.27,High (B2B),B2B,/wholesale/,B2B landing,P2 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine distributor,Commercial,50,20,0.5,High (B2B),B2B,/wholesale/become-a-distributor/,B2B landing,P2 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+pharma wholesale license,Informational,110,14,0.0,Low,B2B,/health-information/ or /wholesale/ guide,Article (legal review),P3 if B2B,"Ubersuggest (Google India, en)",2026-12-25
+what is generic medicine,Informational,5400,39,0.03,Low,-,/health-information/what-is-generic-medicine/,Article (reviewed),P1,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine meaning,Informational,5400,37,0.02,Low,-,/health-information/what-is-generic-medicine/,Same URL (cannibalisation: merge),P1,"Ubersuggest (Google India, en)",2026-12-25
+what are the generic medicine,Informational,6600,66,0.1,Low,-,/health-information/what-is-generic-medicine/,Same URL (merge),P2,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine meaning in hindi,Informational,1900,25,0.01,Low,-,/hi/ version only if Hindi is in scope,Article (hi),P4,"Ubersuggest (Google India, en)",2026-12-25
+difference between brand and generic medicine,Informational,2900,6,0.01,Low-Medium,-,/health-information/generic-vs-brand-medicine/,Article (reviewed),P1,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine vs brand medicine,Informational,1900,29,0.01,Low-Medium,-,/health-information/generic-vs-brand-medicine/,Same URL (merge),P1,"Ubersuggest (Google India, en)",2026-12-25
+generic medicine and branded medicine difference,Informational,590,32,0.02,Low-Medium,-,/health-information/generic-vs-brand-medicine/,Same URL (merge),P2,"Ubersuggest (Google India, en)",2026-12-25
+is generic medicine safe,Informational,720,29,0.61,Medium (trust),-,/health-information/are-generic-medicines-safe/,"Article (reviewed, cited)",P1,"Ubersuggest (Google India, en)",2026-12-25
+list of generic medicine,Informational,2400,49,0.23,Medium,Catalogue,/ingredients/,Ingredient A-Z index,P2,"Ubersuggest (Google India, en)",2026-12-25
+name of generic medicine,Informational,720,28,0.73,Medium,Catalogue,/ingredients/,Ingredient A-Z index (merge),P3,"Ubersuggest (Google India, en)",2026-12-25
+azithromycin 500,Informational,90500,34,0.0,Low-Medium,Azithromycin 500 mg Tablet,/ingredients/azithromycin/,Ingredient page,P2,"Ubersuggest (Google India, en)",2026-12-25
+azithromycin 500 uses,Informational,110000,34,0.0,Low,Azithromycin,/ingredients/azithromycin/,Ingredient page (reviewed),P3,"Ubersuggest (Google India, en)",2026-12-25
+azithromycin 500 mg,Informational,9900,22,0.14,Medium,Azithromycin 500 mg Tablet,/product/azithromycin-500-mg-tablet/,Product page,P2,"Ubersuggest (Google India, en)",2026-12-25
+azithromycin 500 tablet,Transactional,5400,29,0.0,High,Azithromycin 500 mg Tablet,/product/azithromycin-500-mg-tablet/,Product page,P2,"Ubersuggest (Google India, en)",2026-12-25
+azithromycin 500 price,Transactional,2900,22,0.0,High,Azithromycin 500 mg Tablet,/product/azithromycin-500-mg-tablet/,Product page,P2,"Ubersuggest (Google India, en)",2026-12-25
+telmisartan 40 mg,Informational,60500,31,0.21,Medium,Telmisartan 40 mg,/ingredients/telmisartan/,Ingredient page,P2,"Ubersuggest (Google India, en)",2026-12-25
+telmisartan 40,Informational,12100,22,0.305,Medium,Telmisartan 40 mg,/product/telmisartan-40-mg-tablet/,Product page,P2,"Ubersuggest (Google India, en)",2026-12-25
+price of telmisartan 40 mg,Transactional,2900,19,0.03,High,Telmisartan 40 mg,/product/telmisartan-40-mg-tablet/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+telmisartan 40 mg tablet,Transactional,1000,18,0.02,High,Telmisartan 40 mg,/product/telmisartan-40-mg-tablet/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+telmisartan 40 mg and amlodipine 5 mg,Informational,2400,24,0.04,High,Telmisartan 40 mg + Amlodipine 5 mg Tablet,/product/telmisartan-40-mg-amlodipine-5-mg-tablet/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+telmisartan 40 mg amlodipine 5 mg brands,Transactional,390,22,0.01,High,Telmisartan 40 mg + Amlodipine 5 mg Tablet,/product/telmisartan-40-mg-amlodipine-5-mg-tablet/,Product page,P2,"Ubersuggest (Google India, en)",2026-12-25
+pantoprazole 40 mg,Informational,12100,60,0.0,Medium,Pantoprazole 40 mg Tablet,/ingredients/pantoprazole/,Ingredient page,P3,"Ubersuggest (Google India, en)",2026-12-25
+pantoprazole 40 mg tablet,Transactional,3600,29,0.02,High,Pantoprazole 40 mg Tablet,/product/pantoprazole-40-mg-tablet/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+price for pantoprazole 40 mg,Transactional,1300,11,0.02,High,Pantoprazole 40 mg Tablet,/product/pantoprazole-40-mg-tablet/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+atorvastatin 10 mg,Informational,33100,22,0.225,Medium,Atorvastatin,/ingredients/atorvastatin/,Ingredient page,P2,"Ubersuggest (Google India, en)",2026-12-25
+tablet atorvastatin 10 mg,Transactional,3600,32,0.0,High,Atorvastatin 10 mg,/product/atorvastatin-10-mg-tablet/,Product page,P2,"Ubersuggest (Google India, en)",2026-12-25
+price of atorvastatin 10 mg,Transactional,1600,20,0.05,High,Atorvastatin 10 mg,/product/atorvastatin-10-mg-tablet/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+atorvastatin 10 mg aspirin 75 mg,Commercial,880,14,0.04,High,Atorvastatin 10 mg + Aspirin 75 mg Capsule,/product/atorvastatin-10-mg-aspirin-75-mg-capsule/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+amlodipine 5 mg,Informational,27100,21,0.0,Medium,Amlodipine 5 mg,/ingredients/amlodipine/,Ingredient page,P2,"Ubersuggest (Google India, en)",2026-12-25
+amlodipine 5 mg tablet,Transactional,8100,7,0.0,High,Amlodipine Tablet 5mg,/product/amlodipine-5-mg-tablet/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+amlodipine 5 mg price,Transactional,1000,20,0.05,High,Amlodipine Tablet 5mg,/product/amlodipine-5-mg-tablet/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+metformin 500 mg,Informational,9900,15,0.0,Medium,Metformin IP 500 mg Tablet,/ingredients/metformin/,Ingredient page,P2,"Ubersuggest (Google India, en)",2026-12-25
+tablet metformin 500 mg,Transactional,6600,33,0.01,High,Metformin IP 500 mg Tablet,/product/metformin-500-mg-tablet/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+metformin 500 mg price,Transactional,1600,20,0.01,High,Metformin IP 500 mg Tablet,/product/metformin-500-mg-tablet/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+metformin 500 sr,Transactional,880,18,0.0,High,Metformin 500 mg SR,/product/metformin-500-mg-sr-tablet/,Product page,P2,"Ubersuggest (Google India, en)",2026-12-25
+glimepiride 2mg and metformin 500 mg,Transactional,880,12,0.0,High,Glimepiride 2 mg + Metformin 500 mg,/product/glimepiride-2-mg-metformin-500-mg-tablet/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+metformin 500 mg glimepiride 1 mg,Informational,880,18,0.03,High,Glimepiride 1 mg + Metformin 500 mg SR,/product/glimepiride-1-mg-metformin-500-mg-sr-tablet/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+vildagliptin 50 mg and metformin 500 mg,Informational,880,21,0.03,High,Vildagliptin 50 mg + Metformin 500 mg Tablet,/product/vildagliptin-50-mg-metformin-500-mg-tablet/,Product page,P1,"Ubersuggest (Google India, en)",2026-12-25
+sitagliptin 100 metformin 500,Informational,1600,18,0.01,High,Sitagliptin + Metformin,/product/ (exact strength to verify in catalogue),Product page,P2,"Ubersuggest (Google India, en)",2026-12-25
+telmisartan 40 cilnidipine 10,Commercial,720,14,0.02,High,Telmisartan + Cilnidipine,/product/ (exact strength to verify in catalogue),Product page,P2,"Ubersuggest (Google India, en)",2026-12-25
+teneligliptin 20 mg metformin 500,Informational,390,15,0.01,High,Teneligliptin 20 mg + Metformin 500 mg ER Tablet,/product/teneligliptin-20-mg-metformin-500-mg-er-tablet/,Product page,P2,"Ubersuggest (Google India, en)",2026-12-25
+dapagliflozin 10 mg sitagliptin 100 metformin 500,Transactional,480,14,0.02,High,Dapagliflozin + Sitagliptin + Metformin,/product/ (exact strength to verify in catalogue),Product page,P2,"Ubersuggest (Google India, en)",2026-12-25
+amlodipine 5 mg vs telmisartan 40 mg which is better,Comparison (clinical),390,23,0.0,None - do not target,-,none,"Excluded: clinical comparison needs prescriber, not a shop page",Excluded,"Ubersuggest (Google India, en)",2026-12-25
+azithromycin 500 dose for adults,Informational (dosing),2900,37,0.0,None - do not target,-,none,Excluded: dosing advice,Excluded,"Ubersuggest (Google India, en)",2026-12-25
