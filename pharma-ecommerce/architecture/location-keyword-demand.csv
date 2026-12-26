@@ -1,0 +1,83 @@
+level,place,state,measured_monthly_searches_all_patterns,tier,target_url,primary_keyword_and_volume,secondary_keywords_and_volumes
+city,Delhi,Delhi,1300,1,/generic-medicine-wholesale/delhi/delhi/,wholesale medicine market in delhi (390),medicine wholesale market in delhi (260); pharmaceutical distributors in delhi (260); medicine distributor in delhi (110); medicine wholesaler in delhi (90); medicine wholesale in delhi (90); medical wholesale market in delhi (70); generic medicine wholesale market in delhi (30)
+city,Kolkata,West Bengal,1070,1,/generic-medicine-wholesale/west-bengal/kolkata/,medicine wholesale market in kolkata (210),wholesale medicine market in kolkata (170); medicine wholesaler in kolkata (170); medicine distributor in kolkata (140); medicine wholesale in kolkata (140); wholesale medicine distributors in kolkata (110); pharma distributors in kolkata (70); generic medicine wholesale market in kolkata (50); medical wholesale market in kolkata (10)
+city,Bengaluru,Karnataka,690,1,/generic-medicine-wholesale/karnataka/bengaluru/,pharmaceutical distributors in bengaluru (390),wholesale pharmaceutical distributors in bengaluru (110); medicine distributor in bengaluru (70); medical distributors in bengaluru (50); medical wholesale distributors in bengaluru (20); wholesale medicine distributors in bengaluru (20); medicine wholesale market in bengaluru (20); wholesale generic medicine suppliers in bengaluru (10)
+city,Mumbai,Maharashtra,680,1,/generic-medicine-wholesale/maharashtra/mumbai/,pharma distributors in mumbai (320),medicine distributor in mumbai (90); wholesale pharmaceutical distributors in mumbai (90); medical distributors in mumbai (70); medicine wholesale market in mumbai (50); medicine wholesaler in mumbai (40); medical wholesale market in mumbai (20)
+city,Hyderabad,Telangana,650,1,/generic-medicine-wholesale/telangana/hyderabad/,pharmaceutical distributors in hyderabad (320),medical distributors in hyderabad (140); wholesale pharmaceutical distributors in hyderabad (90); wholesale medicine market in hyderabad (50); wholesale generic medicine suppliers in hyderabad (30); medicine wholesale in hyderabad (20)
+city,Chennai,Tamil Nadu,650,1,/generic-medicine-wholesale/tamil-nadu/chennai/,pharmaceutical distributors in chennai (260),pharma distributors in chennai (210); wholesale pharmaceutical distributors in chennai (70); medical distributors in chennai (40); medical wholesale distributors in chennai (30); wholesale generic medicine suppliers in chennai (20); medicine wholesale in chennai (20)
+city,Ahmedabad,Gujarat,610,1,/generic-medicine-wholesale/gujarat/ahmedabad/,pharma distributors in ahmedabad (260),pharmaceutical distributors in ahmedabad (210); wholesale pharmaceutical distributors in ahmedabad (70); medicine wholesale in ahmedabad (70)
+city,Lucknow,Uttar Pradesh,490,1,/generic-medicine-wholesale/uttar-pradesh/lucknow/,wholesale medicine market in lucknow (170),pharma distributors in lucknow (110); medicine wholesaler in lucknow (90); medicine wholesale market in lucknow (70); medicine wholesale in lucknow (50)
+city,Pune,Maharashtra,440,1,/generic-medicine-wholesale/maharashtra/pune/,wholesale medicine market in pune (170),pharmaceutical distributors in pune (170); medicine wholesale market in pune (50); medical distributors in pune (50)
+city,Patna,Bihar,250,2,/generic-medicine-wholesale/bihar/patna/,wholesale medicine market in patna (170),medicine wholesale market in patna (70); pharma distributors in patna (10)
+city,Thiruvananthapuram,Kerala,230,2,/generic-medicine-wholesale/kerala/thiruvananthapuram/,pharmaceutical distributors in thiruvananthapuram (140),pharma distributors in thiruvananthapuram (90)
+city,Guwahati,Assam,220,2,/generic-medicine-wholesale/assam/guwahati/,medicine wholesale in guwahati (110),medicine wholesaler in guwahati (90); pharma distributors in guwahati (20)
+city,Coimbatore,Tamil Nadu,200,2,/generic-medicine-wholesale/tamil-nadu/coimbatore/,pharmaceutical distributors in coimbatore (140),wholesale pharmaceutical distributors in coimbatore (50); medical wholesale distributors in coimbatore (10)
+city,Jaipur,Rajasthan,190,2,/generic-medicine-wholesale/rajasthan/jaipur/,wholesale medicine market in jaipur (90),pharma distributors in jaipur (50); medicine wholesale market in jaipur (30); medical wholesale market in jaipur (20)
+city,Chandigarh,Chandigarh,140,2,/generic-medicine-wholesale/chandigarh/chandigarh/,wholesale medicine market in chandigarh (90),pharma distributors in chandigarh (50)
+city,Bhubaneswar,Odisha,110,2,/generic-medicine-wholesale/odisha/bhubaneswar/,medicine distributor in bhubaneswar (110),
+city,Kolhapur,Maharashtra,100,2,/generic-medicine-wholesale/maharashtra/kolhapur/,pharmaceutical distributors in kolhapur (50),pharma distributors in kolhapur (30); medical distributors in kolhapur (20)
+city,Indore,Madhya Pradesh,90,3,/generic-medicine-wholesale/madhya-pradesh/indore/,pharma distributors in indore (90),
+city,Thrissur,Kerala,90,3,/generic-medicine-wholesale/kerala/thrissur/,pharmaceutical distributors in thrissur (50),pharma distributors in thrissur (40)
+city,Ghaziabad,Uttar Pradesh,70,3,/generic-medicine-wholesale/uttar-pradesh/ghaziabad/,pharma distributors in ghaziabad (40),medicine wholesale market in ghaziabad (30)
+city,Nagpur,Maharashtra,70,3,/generic-medicine-wholesale/maharashtra/nagpur/,pharmaceutical distributors in nagpur (70),
+city,Madurai,Tamil Nadu,70,3,/generic-medicine-wholesale/tamil-nadu/madurai/,pharma distributors in madurai (70),
+city,Navi Mumbai,Maharashtra,70,3,/generic-medicine-wholesale/maharashtra/navi-mumbai/,pharma distributors in navi mumbai (70),
+city,Gurugram,Haryana,60,3,/generic-medicine-wholesale/haryana/gurugram/,pharma distributors in gurugram (40),medicine wholesale market in gurugram (20)
+city,Varanasi,Uttar Pradesh,60,3,/generic-medicine-wholesale/uttar-pradesh/varanasi/,pharma distributors in varanasi (30),medicine wholesale market in varanasi (30)
+city,Mysuru,Karnataka,50,3,/generic-medicine-wholesale/karnataka/mysuru/,pharma distributors in mysuru (50),
+city,Nashik,Maharashtra,50,3,/generic-medicine-wholesale/maharashtra/nashik/,pharma distributors in nashik (50),
+city,Noida,Uttar Pradesh,50,3,/generic-medicine-wholesale/uttar-pradesh/noida/,medicine wholesale market in noida (30),pharma distributors in noida (20)
+city,Guntur,Andhra Pradesh,50,3,/generic-medicine-wholesale/andhra-pradesh/guntur/,medical distributors in guntur (40),medical wholesale distributors in guntur (10)
+city,Ernakulam,Kerala,50,3,/generic-medicine-wholesale/kerala/ernakulam/,wholesale pharmaceutical distributors in ernakulam (30),pharma distributors in ernakulam (20)
+city,Faridabad,Haryana,40,3,/generic-medicine-wholesale/haryana/faridabad/,pharma distributors in faridabad (40),
+city,Vadodara,Gujarat,40,3,/generic-medicine-wholesale/gujarat/vadodara/,pharma distributors in vadodara (40),
+city,Dehradun,Uttarakhand,40,3,/generic-medicine-wholesale/uttarakhand/dehradun/,pharma distributors in dehradun (40),
+city,Hubballi,Karnataka,40,3,/generic-medicine-wholesale/karnataka/hubballi/,pharma distributors in hubballi (40),
+city,Raipur,Chhattisgarh,40,3,/generic-medicine-wholesale/chhattisgarh/raipur/,pharma distributors in raipur (40),
+city,Mangaluru,Karnataka,40,3,/generic-medicine-wholesale/karnataka/mangaluru/,pharma distributors in mangaluru (40),
+city,Surat,Gujarat,40,3,/generic-medicine-wholesale/gujarat/surat/,pharma distributors in surat (40),
+city,Tiruchirappalli,Tamil Nadu,30,3,/generic-medicine-wholesale/tamil-nadu/tiruchirappalli/,pharma distributors in tiruchirappalli (30),
+city,Ludhiana,Punjab,30,3,/generic-medicine-wholesale/punjab/ludhiana/,pharma distributors in ludhiana (30),
+city,Bhopal,Madhya Pradesh,30,3,/generic-medicine-wholesale/madhya-pradesh/bhopal/,pharma distributors in bhopal (30),
+city,Thane,Maharashtra,30,3,/generic-medicine-wholesale/maharashtra/thane/,pharma distributors in thane (30),
+city,Tirupati,Andhra Pradesh,30,3,/generic-medicine-wholesale/andhra-pradesh/tirupati/,medical distributors in tirupati (30),
+city,Vijayawada,Andhra Pradesh,30,3,/generic-medicine-wholesale/andhra-pradesh/vijayawada/,pharma distributors in vijayawada (30),
+city,Aurangabad,Maharashtra,20,3,/generic-medicine-wholesale/maharashtra/aurangabad/,pharmaceutical distributors in aurangabad (20),
+city,Erode,Tamil Nadu,20,3,/generic-medicine-wholesale/tamil-nadu/erode/,pharma distributors in erode (20),
+city,Kalaburagi,Karnataka,20,3,/generic-medicine-wholesale/karnataka/kalaburagi/,medical distributors in kalaburagi (20),
+city,Kozhikode,Kerala,20,3,/generic-medicine-wholesale/kerala/kozhikode/,pharmaceutical distributors in kozhikode (20),
+city,Bareilly,Uttar Pradesh,20,3,/generic-medicine-wholesale/uttar-pradesh/bareilly/,pharma distributors in bareilly (20),
+city,Agra,Uttar Pradesh,20,3,/generic-medicine-wholesale/uttar-pradesh/agra/,pharma distributors in agra (20),
+city,Gwalior,Madhya Pradesh,20,3,/generic-medicine-wholesale/madhya-pradesh/gwalior/,pharma distributors in gwalior (20),
+city,Belagavi,Karnataka,20,3,/generic-medicine-wholesale/karnataka/belagavi/,pharma distributors in belagavi (20),
+city,Satara,Maharashtra,20,3,/generic-medicine-wholesale/maharashtra/satara/,pharma distributors in satara (20),
+city,Solapur,Maharashtra,20,3,/generic-medicine-wholesale/maharashtra/solapur/,pharma distributors in solapur (20),
+city,Ranchi,Jharkhand,20,3,/generic-medicine-wholesale/jharkhand/ranchi/,pharma distributors in ranchi (20),
+city,Kalyan,Maharashtra,20,3,/generic-medicine-wholesale/maharashtra/kalyan/,pharma distributors in kalyan (20),
+city,Puducherry,Puducherry,20,3,/generic-medicine-wholesale/puducherry/puducherry/,pharma distributors in puducherry (20),
+city,Jamshedpur,Jharkhand,20,3,/generic-medicine-wholesale/jharkhand/jamshedpur/,medicine wholesale in jamshedpur (20),
+city,Moradabad,Uttar Pradesh,20,3,/generic-medicine-wholesale/uttar-pradesh/moradabad/,medicine wholesale market in moradabad (20),
+city,Jammu,Jammu and Kashmir,10,3,/generic-medicine-wholesale/jammu-kashmir/jammu/,pharma distributors in jammu (10),
+city,Kollam,Kerala,10,3,/generic-medicine-wholesale/kerala/kollam/,pharmaceutical distributors in kollam (10),
+city,Saharanpur,Uttar Pradesh,10,3,/generic-medicine-wholesale/uttar-pradesh/saharanpur/,pharmaceutical distributors in saharanpur (10),
+city,Thanjavur,Tamil Nadu,10,3,/generic-medicine-wholesale/tamil-nadu/thanjavur/,pharma distributors in thanjavur (10),
+city,Meerut,Uttar Pradesh,10,3,/generic-medicine-wholesale/uttar-pradesh/meerut/,pharma distributors in meerut (10),
+state,Bihar,Bihar,270,state,/generic-medicine-wholesale/bihar/,pharma distributors in bihar,
+state,Kerala,Kerala,240,state,/generic-medicine-wholesale/kerala/,pharma distributors in kerala,
+state,Uttar Pradesh,Uttar Pradesh,190,state,/generic-medicine-wholesale/uttar-pradesh/,pharma distributors in uttar pradesh,
+state,Madhya Pradesh,Madhya Pradesh,140,state,/generic-medicine-wholesale/madhya-pradesh/,pharma distributors in madhya pradesh,
+state,Tamil Nadu,Tamil Nadu,90,state,/generic-medicine-wholesale/tamil-nadu/,pharma distributors in tamil nadu,
+state,Maharashtra,Maharashtra,90,state,/generic-medicine-wholesale/maharashtra/,pharma distributors in maharashtra,
+state,Gujarat,Gujarat,50,state,/generic-medicine-wholesale/gujarat/,pharma distributors in gujarat,
+state,Rajasthan,Rajasthan,50,state,/generic-medicine-wholesale/rajasthan/,pharma distributors in rajasthan,
+state,Karnataka,Karnataka,50,state,/generic-medicine-wholesale/karnataka/,pharma distributors in karnataka,
+state,Assam,Assam,50,state,/generic-medicine-wholesale/assam/,pharma distributors in assam,
+state,Jharkhand,Jharkhand,30,state,/generic-medicine-wholesale/jharkhand/,pharma distributors in jharkhand,
+state,West Bengal,West Bengal,30,state,/generic-medicine-wholesale/west-bengal/,pharma distributors in west bengal,
+state,Chhattisgarh,Chhattisgarh,20,state,/generic-medicine-wholesale/chhattisgarh/,pharma distributors in chhattisgarh,
+state,Punjab,Punjab,20,state,/generic-medicine-wholesale/punjab/,pharma distributors in punjab,
+state,Goa,Goa,20,state,/generic-medicine-wholesale/goa/,pharma distributors in goa,
+locality,Sadashiv Peth,Maharashtra,90,locality,/generic-medicine-wholesale/maharashtra/pune/sadashiv-peth/,medical distributors in sadashiv peth pune (90),
+locality,Bhagirath Palace,Delhi,20,locality,/generic-medicine-wholesale/delhi/delhi/bhagirath-palace/,medicine wholesale market in bhagirath palace (20),
+locality,Chamrajpet,Karnataka,20,locality,/generic-medicine-wholesale/karnataka/bengaluru/chamrajpet/,pharma distributors in chamrajpet bangalore (20),
+locality,South Delhi,Delhi,20,locality,/generic-medicine-wholesale/delhi/delhi/south-delhi/,pharma distributors in south delhi (20),
